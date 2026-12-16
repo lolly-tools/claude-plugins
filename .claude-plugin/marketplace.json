@@ -4,26 +4,28 @@
     "name": "Andy Fitzsimon",
     "url": "https://lolly.tools"
   },
-  "description": "Lolly for Claude: make on-brand files, and work with your organisation's Lolly Work instance.",
+  "description": "Lolly for Claude: make on-brand files on lolly.tools without an account, or connect to your organisation's private Lolly Work instance.",
   "plugins": [
     {
       "name": "lolly",
+      "version": "1.2.7",
       "source": {
         "source": "git-subdir",
         "url": "lolly-tools/lolly",
         "path": "integrations/claude/lolly"
       },
-      "description": "Make on-brand files with Lolly. Adds the Lolly skill and connects the open Lolly MCP server, which needs no account.",
+      "description": "Make on-brand files with public lolly.tools. Adds the Lolly skill and connects the open Lolly MCP server, which needs no account and no token.",
       "category": "design"
     },
     {
       "name": "lolly-work",
+      "version": "1.2.7",
       "source": {
         "source": "git-subdir",
         "url": "lolly-tools/lolly-work",
         "path": "integrations/claude/lolly-work"
       },
-      "description": "Connect Claude to your organisation's Lolly Work instance: governed renders, batches, catalog search, approvals, delivery, invitations and the lw CLI.",
+      "description": "Connect Claude to a private Lolly Work instance with an organisation service token (lwt_...): governed renders, batches, catalog search, approvals, delivery, invitations and the lw CLI.",
       "category": "design"
     }
   ]
