@@ -1,6 +1,6 @@
 # Lolly plugins for Claude
 
-The plugin marketplace for [Lolly](https://lolly.tools) (`1.2.7`). This repository holds one file, the list. Each plugin lives beside the code it describes.
+The plugin marketplace for [Lolly](https://lolly.tools) (`1.3.1`). This repository holds one file, the list. Each plugin lives beside the code it describes.
 
 ```
 /plugin marketplace add lolly-tools/claude-plugins
@@ -10,8 +10,8 @@ The plugin marketplace for [Lolly](https://lolly.tools) (`1.2.7`). This reposito
 
 | Plugin | Version | What it adds | Source |
 |---|---|---|---|
-| `lolly` | `1.2.7` | The Lolly skill and the open `https://lolly.tools` MCP server, which needs no account and no token. Make images, charts, posters, decks, diagrams, QR codes and print files from a design system. | [lolly-tools/lolly](https://github.com/lolly-tools/lolly/tree/main/integrations/claude/lolly) |
-| `lolly-work` | `1.2.7` | The Lolly Work skill and an organisation MCP connection (`/api/v1/mcp`) to your private Lolly Work instance. Prompts for your instance URL and an owner-minted service token (`lwt_...`). | [lolly-tools/lolly-work](https://github.com/lolly-tools/lolly-work/tree/main/integrations/claude/lolly-work) |
+| `lolly` | `1.3.1` | The Lolly skill and the open `https://lolly.tools` MCP server, which needs no account and no token. Make images, charts, posters, decks, diagrams, QR codes and print files from a design system. | [lolly-tools/lolly](https://github.com/lolly-tools/lolly/tree/main/integrations/claude/lolly) |
+| `lolly-work` | `1.3.1` | The Lolly Work skill and an organisation MCP connection (`/api/v1/mcp`) to your private Lolly Work instance. Prompts for your instance URL and an owner-minted service token (`lwt_...`). | [lolly-tools/lolly-work](https://github.com/lolly-tools/lolly-work/tree/main/integrations/claude/lolly-work) |
 
 ## Which setup do I need?
 
